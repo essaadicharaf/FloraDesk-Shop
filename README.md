@@ -12,11 +12,11 @@ Trois profils utilisent l'application :
 
 ### Diagramme de cas d'utilisation
 
-![Diagramme de cas d'utilisation](docs/diagramme-cas-utilisation.png)
+![Diagramme de cas d'utilisation](uml/diagramme-cas-utilisation.png)
 
 ### Diagramme de classes
 
-![Diagramme de classes](docs/diagramme-classes.png)
+![Diagramme de classes](uml/diagramme-classes.png)
 
 ## Suivi du projet
 
